@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fine-Tuned NLP Text Classifier — Sentiment Analysis
 
 A beginner-friendly IEEE LGU AI/ML capstone starter project. It fine-tunes a pretrained
@@ -83,3 +84,6 @@ project/
 You should be able to explain why you selected the dataset, what tokenization does,
 what fine-tuning changes, why you use a separate test set, and what each evaluation metric
 means. See `STUDY_GUIDE.pdf`.
+=======
+# Fine-Tuned-NLP-Text-Classifier
+>>>>>>> 0f65f604ef8d70695318415ecfa4e5610b9b26c8
